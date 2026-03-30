@@ -32,7 +32,7 @@ Resonance is implemented using Python-based Intelligent Contracts on GenLayer.
 This architecture enables flexible reasoning while maintaining verifiable and consistent outcomes.
 ## Project Structure
 
-Bash
+```Bash
 /contracts   # Intelligent contract implementations  
 /api         # Integration tools and documentation  
 /tests       # Validation and consistency testing
