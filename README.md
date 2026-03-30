@@ -36,5 +36,6 @@ This architecture enables flexible reasoning while maintaining verifiable and co
 /contracts   # Intelligent contract implementations  
 /api         # Integration tools and documentation  
 /tests       # Validation and consistency testing
+```
 ## License
 Distributed under the MIT License. See LICENSE for more information.
