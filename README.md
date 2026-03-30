@@ -12,7 +12,7 @@ Many real-world scenarios cannot be reduced to binary conditions. Disputes often
 Resonance addresses this by combining LLM-assisted reasoning with decentralized consensus, enabling applications to process inputs beyond structured data.
 ## Core Concepts
 
-Context-Aware Evaluation
+* **Context-Aware Evaluation:**
 Resonance evaluates inputs using context, intent, and community alignment rather than relying solely on fixed parameters.
 * **Decentralized Arbitration API:**
 A modular interface that allows developers to integrate subjective dispute resolution directly into their applications.
